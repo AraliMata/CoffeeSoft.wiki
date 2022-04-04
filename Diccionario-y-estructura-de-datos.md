@@ -1,3 +1,9 @@
+Aralí Mata
+Angel Corrales
+Laurie Diego
+Santiago Arzaga
+Isaac García
+
 # Diccionario de datos: 
 https://docs.google.com/spreadsheets/d/14X8R3q7waN5WH1et0IMCT_OVGBB8BAFecxVyYbKW7No/edit?usp=sharing# 
 ![image](https://user-images.githubusercontent.com/59677872/161472864-1c5c647d-86cc-41a1-9c6c-714c68a35d2b.png)
