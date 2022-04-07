@@ -108,6 +108,8 @@ Django REST Framework
 
 [https://medium.com/app-dev-community/flutter-connect-with-django-rest-api-9c2a594cf161](https://medium.com/app-dev-community/flutter-connect-with-django-rest-api-9c2a594cf161)
 
+Usaremos este framework ya que junta las tecnologías que tenemos definidas anteriormente.
+
 ---
 
 ## Librería UI
