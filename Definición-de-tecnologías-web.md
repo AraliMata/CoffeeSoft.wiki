@@ -1,7 +1,7 @@
-Aralí Mata
-Laurie Diego
-Santiago Arzaga
-Angel Corrales
+Aralí Mata, 
+Laurie Diego, 
+Santiago Arzaga, 
+Angel Corrales, 
 Isaac García
 
 ## Editores
