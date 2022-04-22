@@ -117,3 +117,49 @@ Usaremos este framework ya que junta las tecnologías que tenemos definidas ante
 Flutter UI→[https://flutterui.design/](https://flutterui.design/)
 
 Usaremos varios elementos de esta librería, ya que no requerimos pntallas muy elaboradas.
+
+---
+
+## Ventajas y Desventajas
+
+### **Flutter**
+
+Ventajas:
+* Popularidad creciente
+* Curva de aprendizaje relativamente sencilla
+* Comunidad activa
+* Utiliza Dart, un lenguaje de programación optimizado para creacion de aplicaciones
+
+Desventajas:
+* El conjunto de herramientas y librerias son limitadas 
+* El soporte a funcionalidades de iOS deja que desear
+* Tamaños de archivos grandes
+* Tecnologia relativamente nueva
+
+### **Django**
+
+Ventajas:
+* Cuenta con muchas funcionalidades incluidas
+* Versátil y escalable
+* Segura
+* Basado en Python, un lenguaje con el cual estamos familiarizados
+
+Desventajas:
+* No es adecuado para proyectos pequeños
+* No puede manejar multiples requests
+* Muchas funcionalidades son dificiles de aprender
+* Falta de convenciones definidas
+
+### **Azure**
+
+Ventajas:
+* Seguro
+* Alta disponibilidad
+* Escalable
+* Permite usar cualquier framework o herramienta necesaria
+* Permite automatizar tareas tediosas
+
+Desventajas:
+* Requiere conocimiento considerable para administrarlo correctamente
+* No existe una alternativa local (Offline) en caso de que se necesite
+* Curva de aprendizaje considerable
