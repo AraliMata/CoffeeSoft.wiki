@@ -150,6 +150,18 @@ Desventajas:
 * Muchas funcionalidades son dificiles de aprender
 * Falta de convenciones definidas
 
+### **Dart**
+
+Ventajas:
+* Se puede utilizar en aplicaciones web, servidores, aplicaciones de consola y aplicaciones móviles
+* Programación estructurada y flexible
+* Lenguaje familiar y fácil de aprender
+* Lenguaje basado en clases e interfaces o POO
+
+Desventajas:
+* Relativamente nuevo para los programadores
+* Los materiales de aprendizaje no están ampliamente disponibles en comparación con JavaScript.
+
 ### **Azure**
 
 Ventajas:
