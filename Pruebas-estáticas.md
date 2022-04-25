@@ -31,10 +31,10 @@
 - [ ]  Guardar información necesaria en base de datos
 - [ ]  Generar archivos
 - [ ]  Balance general
-- [ ]  Relaciones analiticas
+- [ ]  Relaciones analíticas
 - [ ]  Estado de resultados
 - [ ]  Verificar formato archivo de descarga
-- [ ]  Verificar permisos de usaurio para subida de archivos
+- [ ]  Verificar permisos de usuario para subida de archivos
 - [ ]  Registrar nuevos usuarios
 - [ ]  Desarrollo de pruebas
 - [ ]  Pruebas unitarias
@@ -50,14 +50,14 @@
 - [ ]  Parsear archivo
 - [ ]  Mostrar archivo generado
 - [ ]  Balance general
-- [ ]  Relaciones analiticas
+- [ ]  Relaciones analíticas
 - [ ]  Estado de resultados
-- [ ]  Generacion de pantallas
-- [ ]  Login
+- [ ]  Generación de pantallas
+- [ ]  Inicio de sesión
 - [ ]  Registro
 - [ ]  Descarga
 - [ ]  Vista de archivos
-- [ ]  Verficar formato de archivo de subida
+- [ ]  Verificar formato de archivo de subida
 - [ ]  Desarrollo de pruebas
 - [ ]  Pruebas unitarias
 - [ ]  Pruebas de integración
